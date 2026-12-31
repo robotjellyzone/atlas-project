@@ -1,6 +1,6 @@
 # Atlas — Agentic E-commerce Operations Intelligence (Olist)
 
-![CI](https://github.com/robotjellyzone/Personalized-Recommender-project/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/robotjellyzone/Personalized-Recommender-project/actions/workflows/ci.yml)
+[![CI](https://github.com/robotjellyzone/atlas-project/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/robotjellyzone/atlas-project/blob/master/.github/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![Google Gemini ADK](https://img.shields.io/badge/Google%20Gemini-886FBF?logo=googlegemini&logoColor=fff)
 ![Hugging Face Sentence Transformers](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=000)
