@@ -1,0 +1,27 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    ports:
+      - "127.0.0.1:8002:8000"
+    env_file:
+      - .env
+    environment:
+      ATLAS_OLIST_RAW_DIR: /app/data/raw/olist
+      ATLAS_DATA_DIR: /app/data/processed/olist
+      ATLAS_DB_PATH: /app/data/atlas_olist.duckdb
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.ui
+    ports:
+      - "8501:8501"
+    environment:
+      ATLAS_API_URL: http://api:8000
+    depends_on:
+      - api
+    restart: unless-stopped
